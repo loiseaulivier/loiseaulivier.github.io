@@ -149,6 +149,22 @@
     @media print { nav { display: none; } .page-section { display: block; } .event-photos { display: none; } }
     
 .nav-links { column-gap: 1.1rem; }
+    #publications, #talks { counter-reset: entry; }
+#publications .pub-item, #talks .pub-item {
+  display: block; position: relative; counter-increment: entry;
+  border: 0; padding: 0; margin: 0 0 .6rem 2.5rem;
+}
+#publications .pub-item::before, #talks .pub-item::before {
+  content: counter(entry) "."; position: absolute; right: 100%; margin-right: .5rem;
+}
+#publications .pub-item div, #publications .pub-item p,
+#talks .pub-item div, #talks .pub-item p {
+  display: inline; font-size: inherit; color: inherit;
+}
+#publications .pub-year, #talks .pub-year {
+  font-size: inherit; font-weight: 700; color: inherit; margin-right: .3rem;
+}
+#publications .pub-authors { font-weight: 400; }
   </style>
 </head>
 <body>
@@ -670,6 +686,11 @@
     window.addEventListener('popstate', () => showSection(sectionFromHash(), false));
     window.addEventListener('hashchange', () => showSection(sectionFromHash(), false));
   </script>
-
+<script>
+  document.querySelectorAll('#publications .pub-year, #publications .pub-title, #talks .pub-year, #talks .pub-title').forEach(el => {
+    if (!/[.?!]$/.test(el.textContent.trim())) el.append('.');
+    el.after(' ');
+  });
+</script>
 </body>
 </html>
