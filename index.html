@@ -71,11 +71,7 @@
     .section-label { font-size: 2rem; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; margin-bottom: 1.6rem; }
     
 
-    /* RESEARCH */
-    .research-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 3rem; margin-top: 1.5rem; }
-    .research-card { padding: 1.2rem 0 1.4rem; border-top: 1px solid var(--rule); }
-    .research-card h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: .35rem; }
-    .research-card p { font-size: 1rem; line-height: 1.55; margin: 0; }
+
 
     /* PUBLICATIONS AND NEWS */
     .pub-list { list-style: none; }
@@ -175,7 +171,6 @@
       <a href="#" class="nav-name">Dr Olivier-Loiseau</a>
       <ul class="nav-links">
         <li><a href="#" onclick="showSection('home');return false;" data-section="home">Home</a></li>
-        <li><a href="#" onclick="showSection('research');return false;" data-section="research">Research</a></li>
         <li><a href="#" onclick="showSection('publications');return false;" data-section="publications">Publications</a></li>
         <li><a href="#" onclick="showSection('talks');return false;" data-section="talks">Talks</a></li>
         <li><a href="#" onclick="showSection('teaching');return false;" data-section="teaching">Teaching</a></li>
@@ -410,25 +405,6 @@
     </div>
     
   </section><!-- end #home -->
-
-    <!-- RESEARCH -->
-<section id="research" class="page-section">
-  <div class="page-wrap">
-      <p class="section-label">Research</p>
-      <p>My research investigates the formal properties of natural language, drawing on corpus linguistics, diachronic data, and cross-linguistic comparison. Past and current projects include:</p>
-      <div class="research-grid">
-        <div class="research-card"><h3>Clitics</h3><p>My work on clitic placement investigates the proclisis-enclisis alternation in finite and non-finite clauses (in the history of French, in other Romance languages, Greek, and Amazigh), and patterns of clitic climbing, reduplication, and interpolation. I am also interested in the nature of clitic doubling (mainly in Greek) and its consequences on theories of clitic placement.</p></div>
-        <div class="research-card"><h3>Auxiliaries</h3><p>My Probus article offers a minimalist analysis of auxiliary selection in French, where I argue against the traditional hypothesis that argument structure 'decides'. In my NLLT paper, I apply my framework to auxiliary switch, with new data from the diachrony of French and in comparison with Italian and Sardinian.</p></div>
-        <div class="research-card"><h3>Complementizers</h3><p>I observed that some infinitival complementizers (<em>a/de</em>) are merged low in Old French, Old Italian, and Old Occitan. In work co-authored with Anna Paradís, we draw on pan-Romance data to argue that 'prepositional complementizers' can be either true P or true C. When they are the latter, we show that they can be merged in the following domains: CP, IP, or vP.</p></div>
-        <div class="research-card"><h3>Restructuring</h3><p>While my work argues against the existence of 'restructuring', it looks at clause size and long distance phenomena. My research focuses on clitic climbing, auxiliary switch, infinitival complementizers, and the 'know how to' construction. I also include cases of infinitive fronting of the type found in medieval Romance, and I follow the assumption that restructuring is monoclausal. </p></div>
-        <div class="research-card"><h3>Agree</h3><p>I defend the view that formal features can be specified with subfeatures (or rather, subvalues). My formal work on auxiliary selection proposes that Agree tracks indices of person features and questions the notion of argument identity.</p></div>
-        <div class="research-card"><h3>Passives &amp; Impersonals</h3><p>This collaboration with Raffaella Folli questions the nature of <em>si/se</em>-constructions in Italian and in French. Our work addresses the difficulty of differentiating passives from impersonals, and we further demonstrate that it is an issue of the syntax-semantics interface.</p></div>
-        <div class="research-card"><h3>Old French &amp; Old Occitan</h3><p>My work on these languages is quantitative and involves corpus linguistics. I document and quantify morphosyntactic constructions to analyse patterns of change and variation, within and between the two languages. My forthcoming book traces a millennium of French language history and offers formal analyses of clitic placement, word order in finite and non-finite clauses, and restructuring clauses. </p></div>
-        <div class="research-card"><h3>Comparative Romance syntax</h3><p>Much of my work documents and analyses the Romance language, with the systematic inclusion of minoritised varieties. One of the aims of my work is to understand the mechanisms behind the fragmentation of Latin into a multitude of languages. I have mostly worked on French, Occitan, Italian, and Catalan. </p></div>
-        <div class="research-card"><h3>Greek</h3><p>My forthcoming book compares clitic placement across Greek varieties (Standard, Pontic, Cypriot, Italiot, and Tsakonian), with the aim of capturing syntactic variation under a unified analysis. On Standard Modern Greek specifically, my collaboration with Christina Sevdali explores patterns of clitic doubling and reduplication, for they ask questions about long distance phenomena.</p></div>
-      </div>
-    </div>
-</section>
   
   <!-- PUBLICATIONS -->
   <section id="publications" class="page-section">
@@ -597,7 +573,7 @@
           <div class="level-group"><p class="level-heading">Postgraduate</p><ul class="course-list"><li class="course-item"><span class="course-name">CMM531 — Formal Semantics</span></li><li class="course-item"><span class="course-name">Doctoral College — Introduction to LaTeX</span></li></ul></div>
         </div>
         <div class="uni-block">
-          <p class="uni-name">QUEEN'S UNIVERSITY BELFAST (2020-2022</p>
+          <p class="uni-name">QUEEN'S UNIVERSITY BELFAST (2020-2022)</p>
           <div class="level-group"><p class="level-heading" style="margin-top:0;">Undergraduate</p><ul class="course-list"><li class="course-item"><span class="course-name">FRH3101 — Essay Writing</span></li><li class="course-item"><span class="course-name">FRH3101 — Translation</span></li><li class="course-item"><span class="course-name">FRH3050 — French Grammar</span></li><li class="course-item"><span class="course-name">FRH3050 — Oral French</span></li><li class="course-item"><span class="course-name">FRH3050 — Professional French</span></li></ul></div>
         </div>
         <div class="uni-block">
@@ -636,10 +612,9 @@
 
 
 <script>
-    const SECTIONS = ['home', 'research', 'publications', 'talks', 'teaching', 'events'];
+    const SECTIONS = ['home', 'publications', 'talks', 'teaching', 'events'];
     const TITLES = {
       home: 'Dr. Marc Olivier-Loiseau | Theoretical & Historical Linguist',
-      research: 'Research | Marc Olivier-Loiseau',
       publications: 'Publications | Marc Olivier-Loiseau',
       talks: 'Talks | Marc Olivier-Loiseau',
       teaching: 'Teaching | Marc Olivier-Loiseau',
