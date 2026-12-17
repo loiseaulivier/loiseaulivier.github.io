@@ -161,6 +161,11 @@
   font-size: inherit; font-weight: 700; color: inherit; margin-right: .3rem;
 }
 #publications .pub-authors { font-weight: 400; }
+    #publications .pub-item::before, #talks .pub-item::before { content: none; }
+#publications .pub-item, #talks .pub-item {
+  display: grid; grid-template-columns: 5rem 1fr; gap: 1rem; margin: 0 0 1rem;
+}
+#publications .level-heading, #talks .level-heading { border: 0; font-size: 1.4rem; }
   </style>
 </head>
 <body>
